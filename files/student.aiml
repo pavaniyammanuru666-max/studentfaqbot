@@ -1,0 +1,132 @@
+<aiml version="1.0.1" encoding="UTF-8">
+
+<!-- ================= GREETINGS ================= -->
+<category>
+  <pattern>HELLO</pattern>
+  <template>Hello! I am your Student FAQ Bot. Type HELP to see what I can do.</template>
+</category>
+
+<category>
+  <pattern>HI</pattern>
+  <template>Hi there! Ask me any study-related question.</template>
+</category>
+
+<category>
+  <pattern>HEY</pattern>
+  <template>Hey! Need help with your subjects?</template>
+</category>
+
+<!-- ================= HELP MENU ================= -->
+<category>
+  <pattern>HELP</pattern>
+  <template>
+    You can ask questions like:
+    1. What is E-commerce
+    2. What is phishing
+    3. What is API
+    4. What is DBMS
+    5. What is cloud computing
+    6. What is encryption
+  </template>
+</category>
+
+<!-- ================= E-COMMERCE ================= -->
+<category>
+  <pattern>WHAT IS ECOMMERCE</pattern>
+  <template>E-commerce is the buying and selling of goods and services over the internet.</template>
+</category>
+
+<category>
+  <pattern>DEFINE ECOMMERCE</pattern>
+  <template><srai>WHAT IS ECOMMERCE</srai></template>
+</category>
+
+<category>
+  <pattern>TYPES OF ECOMMERCE</pattern>
+  <template>Types include B2B, B2C, C2C, and C2B.</template>
+</category>
+
+<!-- ================= CYBER SECURITY ================= -->
+<category>
+  <pattern>WHAT IS PHISHING</pattern>
+  <template>Phishing is a cyber attack where attackers trick users into revealing sensitive information.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS HACKING</pattern>
+  <template>Hacking is the unauthorized access to computer systems or networks.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS ENCRYPTION</pattern>
+  <template>Encryption is the process of converting data into a secure format to prevent unauthorized access.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS FIREWALL</pattern>
+  <template>A firewall is a security system that monitors and controls incoming and outgoing network traffic.</template>
+</category>
+
+<!-- ================= PROGRAMMING ================= -->
+<category>
+  <pattern>WHAT IS API</pattern>
+  <template>API stands for Application Programming Interface. It allows different software systems to communicate.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS DBMS</pattern>
+  <template>DBMS stands for Database Management System. It is used to store and manage data.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS ALGORITHM</pattern>
+  <template>An algorithm is a step-by-step procedure to solve a problem.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS DATA STRUCTURE</pattern>
+  <template>A data structure is a way of organizing and storing data efficiently.</template>
+</category>
+
+<!-- ================= NETWORKING ================= -->
+<category>
+  <pattern>WHAT IS IP ADDRESS</pattern>
+  <template>An IP address is a unique address used to identify a device on a network.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS DNS</pattern>
+  <template>DNS stands for Domain Name System. It converts domain names into IP addresses.</template>
+</category>
+
+<category>
+  <pattern>WHAT IS HTTP</pattern>
+  <template>HTTP stands for HyperText Transfer Protocol used for communication on the web.</template>
+</category>
+
+<!-- ================= CLOUD ================= -->
+<category>
+  <pattern>WHAT IS CLOUD COMPUTING</pattern>
+  <template>Cloud computing is the delivery of computing services over the internet.</template>
+</category>
+
+<!-- ================= POLITE RESPONSES ================= -->
+<category>
+  <pattern>THANK YOU</pattern>
+  <template>You are welcome!</template>
+</category>
+
+<category>
+  <pattern>BYE</pattern>
+  <template>Goodbye! Happy studying!</template>
+</category>
+
+<!-- ================= DEFAULT ================= -->
+<category>
+  <pattern>*</pattern>
+  <template>
+    Sorry, I didn’t understand that. Type HELP to see available questions.
+  </template>
+</category>
+
+</aiml>
